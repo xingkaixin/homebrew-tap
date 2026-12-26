@@ -1,24 +1,24 @@
 class AgentDump < Formula
   desc "Export and search AI coding assistant sessions"
   homepage "https://github.com/xingkaixin/agent-dump"
-  version "1.3.0"
+  version "1.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/xingkaixin/agent-dump/releases/download/v1.3.0/agent-dump-darwin-arm64"
-      sha256 "508718123649230426565c8a74dfc6f59a704ea4eecf76666bdee79870998d14"
+      url "https://github.com/xingkaixin/agent-dump/releases/download/v1.3.1/agent-dump-darwin-arm64"
+      sha256 "ba6674f55b7a5dd6d55a7568beca9005f2889aaa56e08af87be0c2ff99d25d51"
     end
     on_intel do
-      url "https://github.com/xingkaixin/agent-dump/releases/download/v1.3.0/agent-dump-darwin-x64"
-      sha256 "ed8ae160514ce72895c9b52f7702eb5e9c698a57ce05317203086882388b21f2"
+      url "https://github.com/xingkaixin/agent-dump/releases/download/v1.3.1/agent-dump-darwin-x64"
+      sha256 "698418a2848617c8fd57d712b8dc0988c3d9b1990793b548c4fe2a619ed49718"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/xingkaixin/agent-dump/releases/download/v1.3.0/agent-dump-linux-x64"
-    sha256 "658c0686fd04442cd422b364881849cea2144521c6d468a4d81e84121f12721e"
+    url "https://github.com/xingkaixin/agent-dump/releases/download/v1.3.1/agent-dump-linux-x64"
+    sha256 "4ea59a07c207bafa6c67dd6506f7f30c4f7fdb376113b2fd5981003bbfb54d80"
   end
 
   def install
