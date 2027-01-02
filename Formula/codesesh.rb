@@ -1,19 +1,19 @@
 class Codesesh < Formula
   desc "Browse local AI coding sessions"
   homepage "https://codesesh.xingkaixin.me"
-  version "1.6.2"
+  version "1.6.3"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/xingkaixin/codesesh/releases/download/v1.6.2/codesesh-1.6.2-aarch64-apple-darwin.tar.gz"
-    sha256 "f34c356719d6ee70224c343c5fd2eda2d7c9f3625bbd7472d15c22e8e79cc9bd"
+    url "https://github.com/xingkaixin/codesesh/releases/download/v1.6.3/codesesh-1.6.3-aarch64-apple-darwin.tar.gz"
+    sha256 "5ea8c986794dccc2b42de82839f3d0c05d5522028c391369d31d771ae523f7d8"
   end
 
   on_intel do
-    url "https://github.com/xingkaixin/codesesh/releases/download/v1.6.2/codesesh-1.6.2-x86_64-apple-darwin.tar.gz"
-    sha256 "be772a4a3fdcace35186057bf09c4a263aaa76fd77382fff3542398e268e4422"
+    url "https://github.com/xingkaixin/codesesh/releases/download/v1.6.3/codesesh-1.6.3-x86_64-apple-darwin.tar.gz"
+    sha256 "99ce441b835093a4e16f11051584ec0793cbd7fca68888a71c10180561eef573"
   end
 
   def install
